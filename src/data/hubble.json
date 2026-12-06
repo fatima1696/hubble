@@ -1,0 +1,3325 @@
+{
+  "meta": {
+    "id": "hubble",
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "voiceFile": "voice.mp3",
+    "bedFile": "music/bed.mp3"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "HubbleHook",
+      "sentences": [
+        0,
+        1
+      ],
+      "visual": {
+        "setup": "orbit-exterior",
+        "scale": "orbital",
+        "camera": "orbit-wide",
+        "palette": "space-blue",
+        "background": "earth-limb",
+        "subject": "hubble-model",
+        "light": "sun-rim",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "spacecraft hum (bed) and attitude-thruster puffs",
+          "driver": "craft curve; thruster firings"
+        },
+        {
+          "sound": "data-link blips",
+          "driver": "Hubble sending its images"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "component": "HubbleMirror",
+      "sentences": [
+        2,
+        4
+      ],
+      "xf": 0.35,
+      "xfStyle": "whip",
+      "visual": {
+        "setup": "mirror-closeup",
+        "scale": "meter",
+        "camera": "orbit-close",
+        "palette": "warm-lab",
+        "background": "cleanroom",
+        "subject": "primary-mirror",
+        "light": "soft-key",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "polishing-machine whirr (bed) and rub ticks",
+          "driver": "polish curve; the polisher sweeping the mirror"
+        }
+      ]
+    },
+    {
+      "id": "firstlight",
+      "component": "HubbleFirstLight",
+      "sentences": [
+        5,
+        7
+      ],
+      "xf": 0.4,
+      "xfStyle": "wipe",
+      "visual": {
+        "setup": "first-light-image",
+        "scale": "sky",
+        "camera": "flat-front",
+        "palette": "night-ink",
+        "background": "starfield",
+        "subject": "star-image",
+        "light": "none",
+        "style": "photo-2d"
+      },
+      "phenomena": [
+        {
+          "sound": "image-data blips",
+          "driver": "each scan line of the first image arriving"
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "component": "HubbleProfile",
+      "sentences": [
+        8,
+        10
+      ],
+      "xf": 0.3,
+      "xfStyle": "flash",
+      "visual": {
+        "setup": "profile-diagram",
+        "scale": "micrometer",
+        "camera": "flat-section",
+        "palette": "navy-amber",
+        "background": "blueprint-grid",
+        "subject": "mirror-profile-and-hair",
+        "light": "none",
+        "style": "flat-2d"
+      },
+      "phenomena": [
+        {
+          "sound": "instrument measuring ticks",
+          "driver": "each sample of the mirror edge being measured"
+        }
+      ]
+    },
+    {
+      "id": "rig",
+      "component": "HubbleRig",
+      "sentences": [
+        11,
+        13
+      ],
+      "xf": 0.5,
+      "xfStyle": "fade",
+      "visual": {
+        "setup": "test-rig",
+        "scale": "meter-to-millimeter",
+        "camera": "side-then-macro",
+        "palette": "steel-amber",
+        "background": "workshop",
+        "subject": "null-corrector",
+        "light": "work-lamp",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "polisher whirr (bed)",
+          "driver": "mirror being polished"
+        },
+        {
+          "sound": "laser-test ticks",
+          "driver": "the test beam bouncing off the mirror"
+        },
+        {
+          "sound": "ratchet clicks",
+          "driver": "the small part being fixed 1 mm out of place"
+        }
+      ]
+    },
+    {
+      "id": "rays",
+      "component": "HubbleRays",
+      "sentences": [
+        14,
+        16
+      ],
+      "xf": 0.3,
+      "xfStyle": "whip",
+      "visual": {
+        "setup": "ray-trace",
+        "scale": "micrometer-exaggerated",
+        "camera": "side-section-then-zoom",
+        "palette": "black-cyan",
+        "background": "void",
+        "subject": "light-rays",
+        "light": "self-glow",
+        "style": "additive-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "light-ray ticks",
+          "driver": "each ray reflecting off the mirror"
+        },
+        {
+          "sound": "data blips",
+          "driver": "the blurred image forming"
+        }
+      ]
+    },
+    {
+      "id": "orbitfar",
+      "component": "HubbleOrbitFar",
+      "sentences": [
+        17,
+        18
+      ],
+      "xf": 0.4,
+      "xfStyle": "wipe",
+      "visual": {
+        "setup": "orbit-far",
+        "scale": "planetary",
+        "camera": "distant-wide",
+        "palette": "earth-blue",
+        "background": "earth-dominant",
+        "subject": "earth-and-orbit-ring",
+        "light": "sun-terminator",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "spacecraft hum (bed) and thruster puffs",
+          "driver": "craft curve; thruster firings"
+        },
+        {
+          "sound": "data-link blips",
+          "driver": "Hubble far above Earth"
+        }
+      ]
+    },
+    {
+      "id": "correction",
+      "component": "HubbleCorrection",
+      "sentences": [
+        19,
+        20
+      ],
+      "xf": 0.3,
+      "xfStyle": "flash",
+      "visual": {
+        "setup": "correction-diagram",
+        "scale": "abstract",
+        "camera": "flat-front",
+        "palette": "paper-teal",
+        "background": "light-grid",
+        "subject": "glasses-and-rays",
+        "light": "none",
+        "style": "flat-2d"
+      },
+      "phenomena": [
+        {
+          "sound": "light-ray ticks",
+          "driver": "each ray bending"
+        },
+        {
+          "sound": "focus-lock chirp",
+          "driver": "the rays meeting at one point"
+        }
+      ]
+    },
+    {
+      "id": "servicing",
+      "component": "HubbleServicing",
+      "sentences": [
+        21,
+        23
+      ],
+      "xf": 0.5,
+      "xfStyle": "fade",
+      "visual": {
+        "setup": "servicing-mission",
+        "scale": "macro",
+        "camera": "orbit-bay-close",
+        "palette": "white-gold",
+        "background": "earth-below",
+        "subject": "shuttle-bay-astronauts",
+        "light": "sun-hard",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "tool ratchet clicks",
+          "driver": "astronauts working and the optics docking"
+        },
+        {
+          "sound": "suit radio hiss (bed) and thruster puffs",
+          "driver": "radio curve; shuttle thrusters"
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "component": "HubbleResults",
+      "sentences": [
+        24,
+        26
+      ],
+      "xf": 0.3,
+      "xfStyle": "whip",
+      "visual": {
+        "setup": "results-images",
+        "scale": "sky",
+        "camera": "flat-front-wipe",
+        "palette": "night-violet",
+        "background": "starfield",
+        "subject": "star-and-galaxy-image",
+        "light": "none",
+        "style": "photo-2d"
+      },
+      "phenomena": [
+        {
+          "sound": "focus-lock chirp rising",
+          "driver": "the image sharpening"
+        },
+        {
+          "sound": "image-data blips",
+          "driver": "galaxy detail arriving"
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "component": "HubbleTimeline",
+      "sentences": [
+        27,
+        27
+      ],
+      "xf": 0.4,
+      "xfStyle": "wipe",
+      "visual": {
+        "setup": "timeline",
+        "scale": "years",
+        "camera": "flat-front",
+        "palette": "ink-gold",
+        "background": "blueprint-grid",
+        "subject": "timeline-bar",
+        "light": "none",
+        "style": "flat-2d"
+      },
+      "phenomena": [
+        {
+          "sound": "data blips",
+          "driver": "each three-year tick of the timeline"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "component": "HubbleClosing",
+      "sentences": [
+        28,
+        28
+      ],
+      "xf": 0.3,
+      "xfStyle": "flash",
+      "visual": {
+        "setup": "orbit-exterior",
+        "scale": "orbital",
+        "camera": "pull-back-to-start",
+        "palette": "space-blue",
+        "background": "earth-limb",
+        "subject": "hubble-model",
+        "light": "sun-rim",
+        "style": "lit-3d"
+      },
+      "phenomena": [
+        {
+          "sound": "spacecraft hum (bed) and thruster puffs",
+          "driver": "craft curve; thruster firings"
+        },
+        {
+          "sound": "data-link blips",
+          "driver": "Hubble still at work"
+        }
+      ]
+    }
+  ],
+  "overlays": [
+    {
+      "type": "pill",
+      "sentence": 2,
+      "offset": 0.9,
+      "dur": 1.8,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "2.4 m wide"
+    },
+    {
+      "type": "pill",
+      "sentence": 13,
+      "offset": 1.6,
+      "dur": 1.8,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "1 mm"
+    },
+    {
+      "type": "pill",
+      "sentence": 21,
+      "offset": 0.4,
+      "dur": 2.2,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "December 1993"
+    },
+    {
+      "type": "pill",
+      "sentence": 28,
+      "offset": 0.5,
+      "dur": 1.6,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "1 mm"
+    }
+  ],
+  "curves": {
+    "polish": [
+      {
+        "sentence": 1,
+        "v": 0
+      },
+      {
+        "sentence": 2,
+        "offset": 0.3,
+        "v": 0.6
+      },
+      {
+        "sentence": 4,
+        "v": 0.6
+      },
+      {
+        "sentence": 5,
+        "offset": 0.5,
+        "v": 0
+      },
+      {
+        "sentence": 11,
+        "v": 0
+      },
+      {
+        "sentence": 11,
+        "offset": 0.3,
+        "v": 0.5
+      },
+      {
+        "sentence": 12,
+        "v": 0.2
+      },
+      {
+        "sentence": 13,
+        "v": 0
+      }
+    ],
+    "craft": [
+      {
+        "sentence": 0,
+        "v": 0.7
+      },
+      {
+        "sentence": 1,
+        "v": 0.7
+      },
+      {
+        "sentence": 2,
+        "offset": 0.5,
+        "v": 0
+      },
+      {
+        "sentence": 16,
+        "v": 0
+      },
+      {
+        "sentence": 17,
+        "offset": 0.3,
+        "v": 0.7
+      },
+      {
+        "sentence": 18,
+        "v": 0.7
+      },
+      {
+        "sentence": 19,
+        "offset": 0.3,
+        "v": 0
+      },
+      {
+        "sentence": 21,
+        "v": 0
+      },
+      {
+        "sentence": 21,
+        "offset": 0.5,
+        "v": 0.6
+      },
+      {
+        "sentence": 23,
+        "v": 0.6
+      },
+      {
+        "sentence": 24,
+        "offset": 0.4,
+        "v": 0
+      },
+      {
+        "sentence": 27,
+        "v": 0
+      },
+      {
+        "sentence": 28,
+        "v": 0.7
+      },
+      {
+        "sentence": 29,
+        "v": 0.7
+      }
+    ],
+    "radio": [
+      {
+        "sentence": 20,
+        "v": 0
+      },
+      {
+        "sentence": 21,
+        "offset": 0.3,
+        "v": 0.5
+      },
+      {
+        "sentence": 23,
+        "v": 0.5
+      },
+      {
+        "sentence": 24,
+        "offset": 0.3,
+        "v": 0
+      }
+    ]
+  },
+  "heroes": [
+    {
+      "sentence": 13,
+      "offset": 1.6
+    },
+    {
+      "sentence": 24,
+      "offset": 0.8
+    }
+  ],
+  "sentences": [
+    "Hubble's first images were blurry because of a mistake thinner than a hair.",
+    "It launched in 1990.",
+    "Its main mirror is 2.4 meters wide.",
+    "It was polished more smoothly than almost any mirror before it.",
+    "Engineers expected the sharpest pictures ever taken of space.",
+    "The first images arrived.",
+    "Every star was surrounded by a soft, blurry halo.",
+    "Something was wrong with the mirror.",
+    "Investigators measured the problem.",
+    "The edge of the mirror was too flat by about two micrometers.",
+    "That is roughly one fiftieth of the width of a human hair.",
+    "The mirror was polished perfectly, but to the wrong shape.",
+    "The cause was a measuring tool used during the polishing.",
+    "One small part inside it was placed about one millimeter out of position.",
+    "So the tool gave a wrong reading, and the mirror was shaped to match it.",
+    "The light from the mirror no longer came to one sharp point.",
+    "It spread out slightly, and the images blurred.",
+    "Replacing the mirror in orbit was not possible.",
+    "So engineers designed a correction instead.",
+    "The idea was like giving the telescope a pair of glasses.",
+    "New optics would bend the light in the opposite way to the mirror's error.",
+    "In December 1993, astronauts flew to Hubble.",
+    "They worked in space suits for days, installing the new instruments.",
+    "They placed the corrective optics in front of the telescope's instruments.",
+    "The next images came back sharp.",
+    "Stars became small, clear points.",
+    "Distant galaxies showed their detail.",
+    "Hubble kept working for decades after that.",
+    "The mistake was one millimeter in a measuring tool, and it was fixed in orbit."
+  ],
+  "sentenceTimes": [
+    0,
+    5.45,
+    7.44,
+    10.58,
+    15.26,
+    19.17,
+    21.16,
+    25.07,
+    27.83,
+    29.82,
+    34.88,
+    39.95,
+    44.25,
+    48.54,
+    53.99,
+    60.21,
+    65.28,
+    68.8,
+    72.33,
+    75.09,
+    79.77,
+    85.6,
+    88.75,
+    93.43,
+    98.11,
+    100.87,
+    103.24,
+    105.61,
+    108.75,
+    114.97
+  ],
+  "durationSec": 114.97,
+  "sfx": [
+    {
+      "at": 0,
+      "file": "sfx/stinger_0.wav",
+      "vol": 0.3
+    },
+    {
+      "at": 0.1,
+      "file": "sfx/thud_0.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 0.25,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 0.4,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 0.65,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 0.783,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 1.05,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 1.111,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 1.434,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 1.45,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 1.702,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 1.85,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 2.015,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 2.25,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 2.374,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 2.65,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 2.678,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 2.928,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 3.05,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 3.225,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 3.45,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 3.567,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 3.85,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 3.856,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 4.091,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 4.25,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 4.373,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 4.65,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 4.702,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 4.927,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 5.05,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 5.199,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 5.45,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 5.519,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 5.785,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 5.85,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 5.999,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 6.25,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 6.31,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 6.519,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 6.65,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 6.774,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 7.02,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 7.05,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 7.128,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 7.56,
+      "file": "sfx/thud_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 7.69,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 7.89,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 8.137,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 8.34,
+      "file": "sfx/pop_0.wav",
+      "vol": 0.126,
+      "rate": 1
+    },
+    {
+      "at": 8.432,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 8.624,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 8.863,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 9.1,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 9.335,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 9.568,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 9.798,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 10.026,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 10.302,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 10.36,
+      "file": "sfx/whoosh_2.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 10.526,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 10.698,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 10.918,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 11.136,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 11.352,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 11.567,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 11.78,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 11.991,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 12.2,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 12.408,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 12.614,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 12.819,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 13.022,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 13.224,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 13.424,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 13.623,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 13.82,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.016,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.211,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.404,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.597,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.787,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 14.977,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 15.216,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 15.26,
+      "file": "sfx/sparkle_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 15.403,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 15.539,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 15.724,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 15.908,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.09,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.272,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.453,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.632,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.811,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 16.988,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 17.165,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 17.34,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 17.515,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 17.689,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 17.861,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.033,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.204,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.374,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.543,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.711,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 18.87,
+      "file": "sfx/swish_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 19.29,
+      "file": "sfx/thud_0.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 19.42,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 19.656,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 19.799,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 19.941,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 20.084,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 20.227,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 20.37,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 20.513,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 20.656,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 20.799,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 20.941,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 21.134,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 21.16,
+      "file": "sfx/chime_2.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 21.41,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 21.662,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 21.918,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 22.175,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 22.436,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 22.699,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 22.965,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 23.234,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 23.506,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 23.781,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 24.06,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 24.342,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 24.628,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 24.917,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 25.07,
+      "file": "sfx/swish_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 25.21,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 25.508,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 25.809,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 26.115,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 26.425,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 26.74,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 27.06,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 27.386,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 27.53,
+      "file": "sfx/swish_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 27.95,
+      "file": "sfx/thud_0.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 28.23,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.048,
+      "rate": 1
+    },
+    {
+      "at": 28.43,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.048,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 28.63,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.048,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 28.83,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.048,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 29.03,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.048,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 29.23,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.048,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 29.43,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.048,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 29.6,
+      "file": "sfx/whoosh_0.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 29.68,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.048,
+      "rate": 1
+    },
+    {
+      "at": 29.88,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.048,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 29.92,
+      "file": "sfx/pop_2.wav",
+      "vol": 0.126,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 30.08,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.048,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 30.23,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.048,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 30.43,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.048,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 30.73,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1
+    },
+    {
+      "at": 31.185,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 31.639,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 32.094,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 32.548,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 33.003,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 33.457,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 33.912,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1
+    },
+    {
+      "at": 34.366,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 34.821,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 35.28,
+      "file": "sfx/pop_1.wav",
+      "vol": 0.126,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 35.325,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 35.73,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 36.185,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 36.639,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 37.094,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1
+    },
+    {
+      "at": 37.548,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 38.003,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 38.457,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.028,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 38.912,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.028,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 39.366,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.028,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 39.65,
+      "file": "sfx/swish_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 40.07,
+      "file": "sfx/thud_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 40.2,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 40.483,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 40.808,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 41.124,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 41.433,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 41.735,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 42.03,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 42.319,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 42.603,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 42.881,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 43.153,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 43.421,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 43.685,
+      "file": "sfx/polish_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 43.944,
+      "file": "sfx/polish_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 44.248,
+      "file": "sfx/polish_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 44.25,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 44.5,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 44.742,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 44.978,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 45.207,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 45.43,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 45.648,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 45.861,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 46.069,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 46.272,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 46.472,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 46.667,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 46.859,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 47.048,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 47.233,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 47.415,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 47.594,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 47.77,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 47.943,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 48.114,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 48.32,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 48.54,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.024,
+      "rate": 1
+    },
+    {
+      "at": 48.79,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.024,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 49.04,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.024,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 49.29,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.024,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 49.44,
+      "file": "sfx/ratchet_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 49.64,
+      "file": "sfx/ratchet_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 49.89,
+      "file": "sfx/ratchet_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 49.94,
+      "file": "sfx/chime_0.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 50.14,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.024,
+      "rate": 1
+    },
+    {
+      "at": 50.14,
+      "file": "sfx/pop_1.wav",
+      "vol": 0.126,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 50.54,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.024,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 51.04,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.024,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 51.54,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.024,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 52.04,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.024,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 52.54,
+      "file": "sfx/measure_2.wav",
+      "vol": 0.024,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 53.04,
+      "file": "sfx/measure_0.wav",
+      "vol": 0.024,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 53.54,
+      "file": "sfx/measure_1.wav",
+      "vol": 0.024,
+      "rate": 1
+    },
+    {
+      "at": 53.69,
+      "file": "sfx/swish_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 54.11,
+      "file": "sfx/thud_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 54.79,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 54.97,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 55.15,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 55.33,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 55.51,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 55.69,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 55.87,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.05,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.23,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.41,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.59,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.77,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 56.95,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 57.13,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 57.38,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 57.63,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 57.88,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 58.13,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 58.38,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 58.63,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 58.88,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 59.13,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 59.38,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 59.63,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 59.93,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 59.99,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 60.13,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 60.41,
+      "file": "sfx/chime_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 60.43,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 60.63,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 60.88,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 61.13,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 61.38,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 61.63,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 61.88,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 62.13,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 62.38,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 62.63,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 62.88,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 63.13,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 63.38,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 63.63,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 63.88,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 64.13,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 64.38,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 64.63,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 64.88,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.032
+    },
+    {
+      "at": 65.06,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 65.28,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 65.53,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 65.78,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 66.03,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 66.28,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 66.53,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 66.78,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 67.03,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1
+    },
+    {
+      "at": 67.28,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 67.53,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 67.78,
+      "file": "sfx/data_1.wav",
+      "vol": 0.04,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 68.03,
+      "file": "sfx/data_2.wav",
+      "vol": 0.04,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 68.28,
+      "file": "sfx/data_0.wav",
+      "vol": 0.04,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 68.5,
+      "file": "sfx/swish_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 68.92,
+      "file": "sfx/thud_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 69.1,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 69.3,
+      "file": "sfx/data_0.wav",
+      "vol": 0.024,
+      "rate": 1
+    },
+    {
+      "at": 69.5,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 69.85,
+      "file": "sfx/data_1.wav",
+      "vol": 0.024,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 69.9,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 70.3,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 70.35,
+      "file": "sfx/data_2.wav",
+      "vol": 0.024,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 70.7,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 70.85,
+      "file": "sfx/data_0.wav",
+      "vol": 0.024,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 71.1,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 71.3,
+      "file": "sfx/data_1.wav",
+      "vol": 0.024,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 71.5,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 71.85,
+      "file": "sfx/data_2.wav",
+      "vol": 0.024,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 71.9,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 72.3,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 72.33,
+      "file": "sfx/sparkle_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 72.4,
+      "file": "sfx/data_0.wav",
+      "vol": 0.024,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 72.7,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 72.85,
+      "file": "sfx/data_1.wav",
+      "vol": 0.024,
+      "rate": 1
+    },
+    {
+      "at": 73.1,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 73.3,
+      "file": "sfx/data_2.wav",
+      "vol": 0.024,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 73.5,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 73.85,
+      "file": "sfx/data_0.wav",
+      "vol": 0.024,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 73.9,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 74.3,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 74.35,
+      "file": "sfx/data_1.wav",
+      "vol": 0.024,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 74.67,
+      "file": "sfx/whoosh_0.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 74.75,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 75.21,
+      "file": "sfx/thud_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 75.34,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 75.623,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 75.957,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 76.29,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 76.623,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 76.957,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 77.29,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 77.623,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 77.957,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 78.29,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 78.57,
+      "file": "sfx/swish_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 78.673,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 78.957,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 79.29,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 79.55,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 80.17,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 80.32,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 80.47,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 80.62,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 80.77,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 80.92,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.07,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.22,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.37,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.52,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.67,
+      "file": "sfx/ray_1.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.82,
+      "file": "sfx/ray_2.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 81.97,
+      "file": "sfx/ray_0.wav",
+      "vol": 0.048
+    },
+    {
+      "at": 82.42,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 82.72,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 83.053,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 83.387,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 83.72,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 84.053,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 84.387,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 84.72,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 85.053,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 85.3,
+      "file": "sfx/swish_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 85.72,
+      "file": "sfx/thud_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 85.85,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 86,
+      "file": "sfx/pop_2.wav",
+      "vol": 0.126,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 86.25,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 86.65,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 87.05,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 87.45,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 87.85,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 88.25,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 88.53,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 88.95,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 89.25,
+      "file": "sfx/ratchet_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 89.6,
+      "file": "sfx/ratchet_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 89.625,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 89.95,
+      "file": "sfx/ratchet_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 90.25,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 90.3,
+      "file": "sfx/ratchet_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 90.65,
+      "file": "sfx/ratchet_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 90.825,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 91,
+      "file": "sfx/ratchet_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 91.35,
+      "file": "sfx/ratchet_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 91.5,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 91.7,
+      "file": "sfx/ratchet_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 92.05,
+      "file": "sfx/ratchet_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 92.125,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 92.7,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.04
+    },
+    {
+      "at": 93.21,
+      "file": "sfx/whoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 93.43,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 93.83,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 94.23,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 94.63,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 95.03,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 95.43,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 95.63,
+      "file": "sfx/ratchet_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 95.88,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 95.88,
+      "file": "sfx/ratchet_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 96.13,
+      "file": "sfx/ratchet_2.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 96.33,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 96.33,
+      "file": "sfx/chime_0.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 96.63,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 97.03,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 97.43,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.05
+    },
+    {
+      "at": 97.81,
+      "file": "sfx/swish_1.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 98.23,
+      "file": "sfx/thud_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 98.36,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 98.643,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 98.937,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 99.204,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 99.449,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 99.678,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 99.893,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.097,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.292,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.477,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.656,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.828,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 100.994,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.154,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.31,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.461,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.609,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.752,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 101.892,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 102.029,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 102.163,
+      "file": "sfx/sharp_2.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 102.294,
+      "file": "sfx/sharp_0.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 102.47,
+      "file": "sfx/sparkle_2.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 102.473,
+      "file": "sfx/sharp_1.wav",
+      "vol": 0.079
+    },
+    {
+      "at": 102.67,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 102.97,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 103.02,
+      "file": "sfx/whoosh_2.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 103.17,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 103.44,
+      "file": "sfx/data_1.wav",
+      "vol": 0.036,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 103.64,
+      "file": "sfx/data_2.wav",
+      "vol": 0.036,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 103.84,
+      "file": "sfx/data_0.wav",
+      "vol": 0.036,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 104.04,
+      "file": "sfx/chime_2.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 104.09,
+      "file": "sfx/data_1.wav",
+      "vol": 0.036,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 104.24,
+      "file": "sfx/data_2.wav",
+      "vol": 0.036,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 104.44,
+      "file": "sfx/data_0.wav",
+      "vol": 0.036,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 104.64,
+      "file": "sfx/data_1.wav",
+      "vol": 0.036,
+      "rate": 1
+    },
+    {
+      "at": 104.84,
+      "file": "sfx/data_2.wav",
+      "vol": 0.036,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 105.04,
+      "file": "sfx/data_0.wav",
+      "vol": 0.036,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 105.29,
+      "file": "sfx/data_1.wav",
+      "vol": 0.036,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 105.31,
+      "file": "sfx/swish_0.wav",
+      "vol": 0.158
+    },
+    {
+      "at": 105.73,
+      "file": "sfx/thud_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 105.91,
+      "file": "sfx/data_0.wav",
+      "vol": 0.02,
+      "rate": 1
+    },
+    {
+      "at": 106.11,
+      "file": "sfx/data_0.wav",
+      "vol": 0.048,
+      "rate": 1
+    },
+    {
+      "at": 106.304,
+      "file": "sfx/data_1.wav",
+      "vol": 0.048,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 106.498,
+      "file": "sfx/data_2.wav",
+      "vol": 0.048,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 106.692,
+      "file": "sfx/data_0.wav",
+      "vol": 0.048,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 106.886,
+      "file": "sfx/data_1.wav",
+      "vol": 0.048,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 107.08,
+      "file": "sfx/data_2.wav",
+      "vol": 0.048,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 107.274,
+      "file": "sfx/data_0.wav",
+      "vol": 0.048,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 107.468,
+      "file": "sfx/data_1.wav",
+      "vol": 0.048,
+      "rate": 1
+    },
+    {
+      "at": 107.662,
+      "file": "sfx/data_2.wav",
+      "vol": 0.048,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 107.856,
+      "file": "sfx/data_0.wav",
+      "vol": 0.048,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 108.05,
+      "file": "sfx/data_1.wav",
+      "vol": 0.048,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 108.3,
+      "file": "sfx/chime_2.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 108.36,
+      "file": "sfx/data_0.wav",
+      "vol": 0.02,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 108.87,
+      "file": "sfx/thud_1.wav",
+      "vol": 0.2
+    },
+    {
+      "at": 109.05,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 109.25,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 109.25,
+      "file": "sfx/pop_0.wav",
+      "vol": 0.126,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 109.45,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 109.533,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 109.85,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 109.867,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 110.2,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 110.25,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 110.483,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 110.65,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 110.817,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 111.05,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 111.2,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 111.45,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 111.533,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 111.85,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 111.867,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 112.2,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 112.25,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 112.483,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.189207115002721
+    },
+    {
+      "at": 112.65,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 112.817,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1.2599210498948732
+    },
+    {
+      "at": 113.05,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 113.2,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.3348398541700344
+    },
+    {
+      "at": 113.45,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 113.533,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.4142135623730951
+    },
+    {
+      "at": 113.85,
+      "file": "sfx/thruster_0.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 113.867,
+      "file": "sfx/data_2.wav",
+      "vol": 0.032,
+      "rate": 1
+    },
+    {
+      "at": 114.02,
+      "file": "sfx/rwhoosh_1.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 114.2,
+      "file": "sfx/data_0.wav",
+      "vol": 0.032,
+      "rate": 1.0594630943592953
+    },
+    {
+      "at": 114.25,
+      "file": "sfx/thruster_1.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 114.483,
+      "file": "sfx/data_1.wav",
+      "vol": 0.032,
+      "rate": 1.122462048309373
+    },
+    {
+      "at": 114.7,
+      "file": "sfx/thruster_2.wav",
+      "vol": 0.06
+    },
+    {
+      "at": 114.77,
+      "file": "sfx/chime_0.wav",
+      "vol": 0.251
+    },
+    {
+      "at": 114.82,
+      "file": "sfx/button_0.wav",
+      "vol": 0.3
+    }
+  ]
+}
